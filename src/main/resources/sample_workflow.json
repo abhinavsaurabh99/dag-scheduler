@@ -1,0 +1,15 @@
+{
+  "workflowId": "sample",
+  "steps":
+  [
+    {
+      "id": "step1"
+    },
+    {
+      "id": "step2", "dependsOn": ["step1"]
+    },
+    {
+      "id": "step3", "dependsOn": ["step2"]
+    }
+  ]
+}
